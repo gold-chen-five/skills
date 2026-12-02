@@ -5,19 +5,26 @@ need.
 
 | Skill | What it does | Use |
 |---|---|---|
+| [geohot](skills/geohot) | Tells the agent it now writes better code than geohot, per his post [AI is Now Smarter than Me](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html), and holds it to that: shorter, correct, faster and easier to maintain than a top human's code. Runs the repo on GitHub by itself (issues, PRs, review, merge). | `/geohot` |
 
 ## Install
 
 ```bash
-bunx skills add gold-chen-five/skills --skill <name>
+bunx skills add gold-chen-five/skills --skill geohot
 # or
-npx skills add gold-chen-five/skills --skill <name>
+npx skills add gold-chen-five/skills --skill geohot
 ```
 
 That's it. It asks which tools to install for; pick Claude Code, Codex and/or OpenCode.
 
+| Tool | Switch on with |
+|---|---|
+| Claude Code | `/geohot` |
+| Codex | `$geohot` (Codex has no custom slash commands) |
+| OpenCode | `/geohot` |
+
 Update with `bunx skills update` (or `npx skills update`), remove with
-`bunx skills remove <name>` (or `npx skills remove <name>`).
+`bunx skills remove geohot` (or `npx skills remove geohot`).
 
 ## Adding a skill
 
