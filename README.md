@@ -5,26 +5,19 @@ need.
 
 | Skill | What it does | Use |
 |---|---|---|
-| [learn](skills/learn) | Learning mode based on *Make It Stick*: a teacher that explains things in depth with concrete, worked examples instead of quizzing you. | `/learn` |
 
 ## Install
 
 ```bash
-bunx skills add gold-chen-five/skills --skill learn
+bunx skills add gold-chen-five/skills --skill <name>
 # or
-npx skills add gold-chen-five/skills --skill learn
+npx skills add gold-chen-five/skills --skill <name>
 ```
 
 That's it. It asks which tools to install for; pick Claude Code, Codex and/or OpenCode.
 
-| Tool | Switch on with |
-|---|---|
-| Claude Code | `/learn` |
-| Codex | `$learn` (Codex has no custom slash commands) |
-| OpenCode | `/learn` |
-
 Update with `bunx skills update` (or `npx skills update`), remove with
-`bunx skills remove learn` (or `npx skills remove learn`).
+`bunx skills remove <name>` (or `npx skills remove <name>`).
 
 ## Adding a skill
 
