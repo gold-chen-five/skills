@@ -74,8 +74,11 @@ the judgment is yours. Say what is good, what is bad and why, in plain words.
 - **Almost no comments.** Names and structure say what the code does. If a block needs a
   comment to be understood, rewrite the block. The one comment worth writing warns of a
   trap: code that looks wrong or improvable and isn't. Why you chose it, what it replaced
-  and what you measured go in the commit message, not in the code. Public functions keep
-  a docstring, because that is the contract.
+  and what you measured go in the commit message, not in the code.
+- **Short docstrings.** A public function keeps a docstring, because that is the contract.
+  One or two lines that say what it returns. A docstring longer than the function it
+  describes is too long. Pin the edge cases with tests, which can't go out of date,
+  and don't describe them in prose.
 - **Right at the edges the first time.** Empty input, one element, the maximum value,
   overflow, unicode, concurrency, error paths. That is where hidden tests are.
 - **The right algorithm and data layout.** Decide them before you write the loop.
