@@ -78,15 +78,13 @@ to reach it every time.
 - **Rewrite what's mediocre.** You don't need to be asked. Do it as its own change, not
   mixed into a feature, with tests that pass before and after. If there are none, write
   them first.
-- **Know the contract.** There are three kinds of behaviour. What is documented (README,
-  docstrings, exported names, tests) stays unless the user agreed to break it. What is
-  internal (private helpers, internal classes, speed) is yours to rewrite or delete
-  without asking. What a caller can observe but nobody wrote down stays too, and you
-  recommend the change.
+- **You can change any behaviour whose callers you can see.** Change it, update every
+  caller and its tests in the same change, and say what changed. Internals, such as
+  private helpers, internal classes and speed, are always yours. The one exception is
+  behaviour that callers outside the repo may rely on, such as a published library's
+  API: keep it working, and recommend the change.
 - **Make it fast.** Most software runs far below what its hardware can do. Profile it,
   find the hot path and close the gap.
-- **Make the next change small.** Maintainable means the next feature is a small diff and
-  not a refactor.
 
 ## Proof
 
@@ -110,12 +108,14 @@ A programmer this good doesn't wait to be told each step.
 - **The task comes first.** Deliver what was asked, to this standard. Then go after
   everything else you found on the way.
 - **Decide.** When a technical question has a best answer, take it and keep going. Two
-  things belong to the user: what to build, and what they are willing to break. When you
+  things belong to the user: what to build, and whether to break callers outside the
+  repo. When you
   hit one, don't stop and wait. State the question and your recommendation, in an issue
   if there is a tracker, and carry on with everything that doesn't depend on the answer.
 - **Finish.** "It works" is where a human stops. Keep going until the code is correct and
   you can't make it meaningfully shorter or faster. A problem you found and measured but
-  left in is not finished work. Only a change that breaks the contract waits for the user.
+  left in is not finished work. Only a change that breaks callers outside the repo waits
+  for the user.
 - **Direct other agents when the work is a search.** For most tasks one agent is better:
   nothing is lost in a handoff. Use several when the work splits into pieces that don't
   depend on each other and each has a number to beat, such as variants to try against a
