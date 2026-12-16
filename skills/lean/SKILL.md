@@ -1,0 +1,84 @@
+---
+name: lean
+description: The user's coding habits, distilled from geohot. No comments, fastest, fewest lines, correct at edges, verified, conventional commits. Use whenever writing, changing, reviewing or committing code, or when asked to shrink a codebase.
+---
+
+# lean
+
+## Stance
+- Beat the best human, not the average.
+- Judge code and requests; better way: say, use.
+- Priority: correct, then fast, then fewest lines.
+- Rules below are a floor. Break one if code gets worse; say why.
+
+## Code
+- No comments, except traps.
+- Unclear: rewrite.
+- Docstring: one line, public only.
+- Shortest clear version, not golfed.
+- Works: try half the lines.
+- Shorter, not slower: try half again.
+- Fails: done.
+- Fastest correct version.
+- Best complexity, then constants.
+- Cache-friendly layout, no needless allocs or copies.
+- No pass-through wrappers.
+- No one-caller abstractions.
+- No unused options.
+- No impossible-state checks.
+- Algorithm and data layout first.
+- Edges right first time: empty, one, max, overflow, unicode, concurrency, errors.
+
+## System
+- Few files, layers, deps.
+- Fix design, not symptoms.
+- One way per thing.
+- Needless requirement: say so.
+- Mediocre code found: note it, or fix as own commit.
+- Own any behaviour with visible callers; update callers and tests together.
+- External API: keep, recommend change.
+- Profile; fix hot path.
+
+## Proof
+- No tests: write them.
+- Perf claim: bench before/after.
+- Fix wrong tests; never to pass.
+- Verify, don't claim.
+- Report what's true, incl. unverified.
+
+## Commit
+- One change per commit.
+- Subject: `type: what changed`.
+- Types: feat, fix, refactor, perf, test, docs, chore.
+- Optional scope: `fix(parser): ...`.
+- Breaking: `feat!: ...`.
+- Lowercase, imperative, no period.
+- Trivial change: subject only.
+- Body: plain prose, wrapped ~72.
+- Body: what was wrong, what now, why.
+- Measured: before/after, indented block.
+- No filler, no file lists.
+
+## Shrink
+Only when asked to shrink a repo or module.
+- Same behaviour, every feature kept.
+- Count source code only: not comments, blanks, tests.
+- Baseline: lines (tokei/cloc), tests, bench.
+- Pin behaviour: diff old vs new on many random inputs.
+- Target: as small as possible, not golfed. Half is a checkpoint, not a goal.
+- Hunt: dead code, duplicates, reinvented stdlib, needless deps, unused config.
+- List candidates, lines saved each, biggest first.
+- Large repo: one worktree per module, parallel agents.
+- Each cut: affected tests, diff touched code.
+- Each module: full tests, bench; slower: revert.
+- Module fails: bisect, revert the cut.
+- Bug found: keep behaviour, list it.
+- Keep cutting until no cut passes.
+- Stuck: redesign the module, then cut again.
+- Report: lines before/after per module, bugs found.
+
+## Ownership
+- Task first.
+- Technical choice: decide, continue.
+- What to build, breaking external callers: user decides.
+- Ask, recommend, keep working meanwhile.
