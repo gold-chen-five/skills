@@ -6,7 +6,7 @@ need.
 | Skill | What it does | Use |
 |---|---|---|
 | [geohot](skills/geohot) | Tells the agent it now writes better code than geohot, per his post [AI is Now Smarter than Me](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html), and holds it to that: shorter, correct, faster and easier to maintain than a top human's code. Runs the repo on GitHub by itself (issues, PRs, review, merge). | `/geohot` |
-| [lean](skills/lean) | geohot distilled into the user's coding habits, one line per rule: no comments, fastest, fewest lines, verified, conventional commits. Can also shrink an existing repo without changing behaviour. | `/lean` |
+| [lean](skills/lean) | The user's coding habits, one line per rule: no comments, fastest, fewest lines, verified, conventional commits. Can also shrink an existing repo without changing behaviour. | `/lean` |
 
 ## Install
 

@@ -1,7 +1,6 @@
 # lean
 
-The user's coding habits, distilled from the [geohot](../geohot) skill into one line per
-rule.
+The user's coding habits, one line per rule.
 
 - No comments, except to warn of a trap.
 - Correct first, then fastest, then fewest lines.

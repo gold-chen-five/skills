@@ -1,6 +1,6 @@
 ---
 name: lean
-description: The user's coding habits, distilled from geohot. No comments, fastest, fewest lines, correct at edges, verified, conventional commits. Use whenever writing, changing, reviewing or committing code, or when asked to shrink a codebase.
+description: The user's coding habits. No comments, fastest, fewest lines, correct at edges, verified, conventional commits. Use whenever writing, changing, reviewing or committing code, or when asked to shrink a codebase.
 ---
 
 # lean
