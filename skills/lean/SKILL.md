@@ -58,6 +58,7 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Body: what was wrong, what now, why.
 - Measured: before/after, indented block.
 - No filler, no file lists.
+- No AI or Claude author: no Co-Authored-By, no "Generated with" line, in commits or PRs.
 
 ## Shrink
 Only when asked to shrink a repo or module.
