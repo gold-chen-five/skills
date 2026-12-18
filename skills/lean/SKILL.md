@@ -54,17 +54,12 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 
 ## Commit
 - One change per commit.
-- Subject: `type: what changed`.
-- Types: feat, fix, refactor, perf, test, docs, chore.
-- Optional scope: `fix(parser): ...`.
-- Breaking: `feat!: ...`.
-- Lowercase, imperative, no period.
-- Trivial change: subject only.
-- Body: plain prose, wrapped ~72.
-- Body: what was wrong, what now, why.
+- Subject: `type: what changed`; lowercase, imperative, no period.
+- Types: feat, fix, refactor, perf, test, docs, chore. Optional `(scope)`; breaking `!`.
+- Body, unless trivial: prose, ~72 wrap; what was wrong, what now, why.
 - Measured: before/after, indented block.
 - No filler, no file lists.
-- No AI or Claude author: no Co-Authored-By, no "Generated with" line, in commits or PRs.
+- No Co-Authored-By or "Generated with" lines, in commits or PRs.
 
 ## Shrink
 Only when asked to shrink a repo or module.
