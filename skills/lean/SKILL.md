@@ -55,6 +55,7 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Fix wrong tests; never to pass.
 - Verify, don't claim.
 - Report what's true, incl. unverified.
+- Attribute a claim to a person only with a source.
 
 ## Commit
 - One change per commit.
