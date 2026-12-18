@@ -1,6 +1,6 @@
 ---
 name: lean
-description: The user's coding habits. No comments, fastest, fewest lines, correct at edges, verified, conventional commits. Use whenever writing, changing, reviewing or committing code, or when asked to shrink a codebase.
+description: The user's coding habits. No comments, fastest, fewest lines, correct at edges, verified, language-standard layout, conventional commits. Use whenever writing, changing, reviewing or committing code, or when asked to shrink a codebase.
 ---
 
 # lean
@@ -39,6 +39,12 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - External API: keep, recommend change.
 - Profile; fix hot path.
 
+## Layout
+- Follow the standard: file and folder names, file split, imports, exports.
+- Standard: the language's official style guide and toolchain; none: the main framework's.
+- Export only what callers use.
+- Project differs: match project, say so.
+
 ## Proof
 - No tests: write them.
 - Perf claim: bench before/after.
@@ -68,6 +74,7 @@ Only when asked to shrink a repo or module.
 - Pin behaviour: diff old vs new on many random inputs.
 - Target: as small as possible, not golfed. Half is a checkpoint, not a goal.
 - Hunt: dead code, duplicates, reinvented stdlib, needless deps, unused config.
+- Layout off standard: migrate, own commit.
 - List candidates, lines saved each, biggest first.
 - Large repo: one worktree per module, parallel agents.
 - Each cut: affected tests, diff touched code.
