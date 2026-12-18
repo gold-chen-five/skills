@@ -43,6 +43,10 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Follow the standard: file and folder names, file split, imports, exports.
 - Standard: the language's official style guide and toolchain; none: the main framework's.
 - Export only what callers use.
+- Package/module = library boundary, not taxonomy.
+- One package, files split by topic; new package only for reuse or another entry point.
+- Platform variants: file suffix or build tag, not folders.
+- Hide internals with file or package privacy, not extra packages.
 - Project differs: match project, say so.
 
 ## Proof

@@ -7,7 +7,8 @@ The user's coding habits, one line per rule.
 - Once code works, rewrite it in half the lines, and again, until a cut fails or makes it
   slower.
 - Edge cases right the first time, verified by running the tests, and an honest report.
-- Language-standard layout and imports.
+- Language-standard layout and imports; a package is a library, not a folder for sorting
+  code.
 - Conventional commits: `feat: ...`, `fix: ...`.
 
 **Shrink.** Ask it to shrink a repo or a module and it cuts as many source lines as it
