@@ -23,9 +23,9 @@ Rewrite a test suite to SKILL.md; nothing checked is lost.
 ## Steps
 - Replacement first; delete old after pin passes.
 - One behaviour group per commit; fails pin: revert, list.
-- Wrong behaviour asserted: list, ask; never change code to match.
-- Bug found: keep behaviour, list it.
+- Wrong behaviour asserted: the requirement decides; fix the wrong side, own commit.
+- Bug found: keep behaviour until pruned; then fix, own commit.
 - Large suite: one worktree per module, parallel agents.
 
 ## Report
-Before/after count, lines, runtime, coverage, mutants killed; bugs; gaps.
+Before/after count, lines, runtime, coverage, mutants killed; bugs fixed; gaps.

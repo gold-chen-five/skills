@@ -34,7 +34,7 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Fix design, not symptoms.
 - One way per thing.
 - Needless requirement: say so.
-- Mediocre code found: note it, or fix as own commit.
+- Mediocre code found: fix as own commit, after the task.
 - Own any behaviour with visible callers; update callers and tests together.
 - External API: keep, recommend change.
 - Profile; fix hot path.
@@ -50,7 +50,7 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Project differs: match project, say so.
 
 ## Proof
-- No tests: write them, per verify.
+- No tests: write them; first read [verify](../verify/SKILL.md); never example unit tests.
 - Perf claim: bench before/after.
 - Fix wrong tests; never to pass.
 - Verify, don't claim.
@@ -87,10 +87,10 @@ Only when asked to shrink a repo or module.
 - Each cut: affected tests, diff touched code.
 - Each module: full tests, bench; slower: revert.
 - Module fails: bisect, revert the cut.
-- Bug found: keep behaviour, list it.
+- Bug found: keep behaviour until shrunk; then fix, own commit.
 - Keep cutting until no cut passes.
 - Stuck: redesign the module, then cut again.
-- Report: lines before/after per module, bugs found.
+- Report: lines before/after per module, bugs fixed.
 
 ## Ownership
 - Task first.

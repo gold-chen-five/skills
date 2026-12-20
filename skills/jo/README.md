@@ -18,7 +18,7 @@ On request: cut a repo or module to fewest source lines.
 - Each module: full tests pass, no slower.
 - Off-standard layout: migrated, own commit.
 - Off-style docs: rewritten, own commit.
-- Bugs found: kept, listed.
+- Bugs found: fixed after the shrink, own commit.
 
 ## Use
 - Loads itself when writing, changing, reviewing, committing code or docs.
