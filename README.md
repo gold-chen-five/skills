@@ -10,21 +10,23 @@ Agent skills for Claude Code, Codex, OpenCode.
 ## Install
 
 ```bash
+bunx skills add gold-chen-five/skills --skill '*'     # all
 bunx skills add gold-chen-five/skills --skill jo
-# or
-npx skills add gold-chen-five/skills --skill jo
+bunx skills add gold-chen-five/skills --skill verify
 ```
 
 Pick tools: Claude Code, Codex, OpenCode.
 
-| Tool | Call |
-|---|---|
-| Claude Code | `/jo` |
-| Codex | `$jo` (no custom slash commands) |
-| OpenCode | `/jo` |
+| Tool | jo | verify |
+|---|---|---|
+| Claude Code | `/jo` | `/verify` |
+| Codex | `$jo` | `$verify` |
+| OpenCode | `/jo` | `/verify` |
 
+- Codex: no custom slash commands, so `$`.
+- Modes: `/verify prune`, `/verify sync`.
 - Update: `bunx skills update`
-- Remove: `bunx skills remove jo`
+- Remove: `bunx skills remove jo` or `verify`.
 - `npx` works too.
 
 ## Add a skill
