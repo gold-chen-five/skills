@@ -5,27 +5,26 @@ need.
 
 | Skill | What it does | Use |
 |---|---|---|
-| [geohot](skills/geohot) | Tells the agent it now writes better code than geohot, per his post [AI is Now Smarter than Me](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html), and holds it to that: shorter, correct, faster and easier to maintain than a top human's code. Runs the repo on GitHub by itself (issues, PRs, review, merge). | `/geohot` |
 | [lean](skills/lean) | The user's coding habits, one line per rule: no comments, fastest, fewest lines, verified, conventional commits. Can also shrink an existing repo without changing behaviour. | `/lean` |
 
 ## Install
 
 ```bash
-bunx skills add gold-chen-five/skills --skill geohot   # or --skill lean
+bunx skills add gold-chen-five/skills --skill lean
 # or
-npx skills add gold-chen-five/skills --skill geohot
+npx skills add gold-chen-five/skills --skill lean
 ```
 
 That's it. It asks which tools to install for; pick Claude Code, Codex and/or OpenCode.
 
 | Tool | Switch on with |
 |---|---|
-| Claude Code | `/geohot` |
-| Codex | `$geohot` (Codex has no custom slash commands) |
-| OpenCode | `/geohot` |
+| Claude Code | `/lean` |
+| Codex | `$lean` (Codex has no custom slash commands) |
+| OpenCode | `/lean` |
 
 Update with `bunx skills update` (or `npx skills update`), remove with
-`bunx skills remove geohot` (or `npx skills remove geohot`).
+`bunx skills remove lean` (or `npx skills remove lean`).
 
 ## Adding a skill
 
