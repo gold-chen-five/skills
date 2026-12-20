@@ -8,35 +8,36 @@ description: The user's coding habits. Use whenever writing, changing, reviewing
 ## Stance
 - Beat the best human, not the average.
 - Judge code and requests; better way: say, use.
-- Priority: correct, then fast, then fewest lines.
+- Priority: correct, then fast, then fewest concepts.
 - Rules below are a floor. Break one if code gets worse; say why.
 
 ## Flow
 Checks per [verify](../verify/SKILL.md).
 1. Promise at risk: new design, TLA+ before code; existing code, model it from the code.
-2. Failing test; Lean statement.
+2. Behaviour change: failing test first; Lean statement.
 3. Code; inner loop: property, affected tests.
 4. Full suite, end-to-end.
 5. Proof, code verifier; break once.
 6. Report.
 
 ## Code
-- No comments, except traps.
+- Comments: only the non-obvious why: traps, invariants, unusual choices.
 - Unclear: rewrite.
-- Docstring: one line, public only.
-- Shortest clear version, not golfed.
-- Works: try half the lines.
-- Shorter, not slower: try half again.
-- Fails: done.
-- Fastest correct version.
-- Best complexity, then constants.
-- Cache-friendly layout, no needless allocs or copies.
+- Docstring: public only; as long as callers need.
+- Fewest concepts: branches, states, special cases, layers; lines follow.
+- Works: find the design where special cases vanish; then cut.
+- Size in tokens, not lines; cramming saves nothing.
+- Asserts, comments, tests: not counted.
+- Shorter, not slower, not denser.
+- Best complexity everywhere.
+- Hot path: fastest; cache-friendly layout, no needless allocs or copies.
+- Elsewhere: clearest.
 - No pass-through wrappers.
 - No one-caller abstractions.
 - No unused options.
-- No impossible-state checks.
+- Impossible states: unrepresentable by types first; else assert; never handle.
 - Algorithm and data layout first.
-- Edges right first time, and tested: empty, one, max, overflow, unicode, concurrency, errors.
+- Edges right first time, and tested: empty, one, max, overflow, unicode, concurrency, errors, untrusted input.
 
 ## System
 - Few files, layers, deps.

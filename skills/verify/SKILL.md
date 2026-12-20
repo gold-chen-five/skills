@@ -12,6 +12,7 @@ description: The user's testing and verification habits. Use when writing or run
 
 ## Tests
 - No example unit tests; use integration, end-to-end, property, differential.
+- Examples allowed: spec test vectors, known failing inputs.
 - Integration: real parts wired: DB, queue, files, network.
 - End-to-end: entry point to output.
 - Keep a test only if: behaviour broken, it fails; internals changed, it passes.
