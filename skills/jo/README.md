@@ -3,6 +3,7 @@
 The user's coding habits, one rule per line.
 
 ## Rules
+- Flow: design check, failing test, code, full suite, proof.
 - No comments, except traps.
 - Correct, then fast, then short.
 - Works: halve it; repeat until a cut fails or slows.

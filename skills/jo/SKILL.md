@@ -11,6 +11,15 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Priority: correct, then fast, then fewest lines.
 - Rules below are a floor. Break one if code gets worse; say why.
 
+## Flow
+Checks per [verify](../verify/SKILL.md).
+1. Promise at risk: new design, TLA+ before code; existing code, model it from the code.
+2. Failing test; Lean statement.
+3. Code; inner loop: property, affected tests.
+4. Full suite, end-to-end.
+5. Proof, code verifier; break once.
+6. Report.
+
 ## Code
 - No comments, except traps.
 - Unclear: rewrite.

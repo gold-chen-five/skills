@@ -60,9 +60,6 @@ description: Verification habits. Integration, end-to-end, property tests on rea
 - Not from this change: fix as own commit, after the task.
 - Needs a design trade-off or breaks external callers: recommend, ask; keep working.
 
-## Order
-Target, spec, tests, check (break once), report.
-
 ## Report
 - Sized to the change: small change, one line.
 - Tests run, results, data source; added, deleted, why; mocks, why.
