@@ -1,9 +1,9 @@
 ---
-name: lean
+name: jo
 description: The user's coding habits. No comments, fastest, fewest lines, correct at edges, verified, language-standard layout, conventional commits, terse structured docs. Use whenever writing, changing, reviewing or committing code or docs, or when asked to shrink a codebase.
 ---
 
-# lean
+# jo
 
 ## Stance
 - Beat the best human, not the average.

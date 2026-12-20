@@ -1,4 +1,4 @@
-# lean
+# jo
 
 The user's coding habits, one rule per line.
 
@@ -22,4 +22,4 @@ On request: cut a repo or module to fewest source lines.
 
 ## Use
 - Loads itself when writing, changing, reviewing, committing code or docs.
-- `/lean`: call by name.
+- `/jo`: call by name.
