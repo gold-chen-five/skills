@@ -4,7 +4,10 @@ Cut a repo or module to fewest concepts and source tokens, same behaviour.
 
 - Same behaviour, every feature kept.
 - Count source tokens only: not comments, asserts, tests.
-- Baseline: source tokens (language lexer), tests, bench.
+- Baseline: source tokens, tests, bench.
+- Tokens: `uv run --with pygments` [count_tokens.py](count_tokens.py) `<paths>`; any language; skips comments, docstrings, asserts, tests.
+- Exact counts needed: tree-sitter or the language's lexer.
+- Same counter before and after.
 - Pin behaviour: diff old vs new on many random inputs.
 - Target: as small as possible, not golfed. Half is a checkpoint, not a goal.
 - Hunt: dead code, duplicates, reinvented stdlib, needless deps, unused config.

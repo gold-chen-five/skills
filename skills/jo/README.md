@@ -16,6 +16,7 @@ The user's coding habits, one rule per line.
 ## Shrink
 On request: cut a repo or module to fewest concepts and tokens.
 - Same behaviour, every feature kept.
+- Size: tokens, via `count_tokens.py`; cramming doesn't count.
 - Each cut: diffed on random inputs, own commit.
 - Each module: full tests pass, no slower.
 - Off-standard layout: migrated, own commit.
