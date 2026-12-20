@@ -10,12 +10,13 @@ The user's coding habits, one line per rule.
 - Language-standard layout and imports; a package is a library, not a folder for sorting
   code.
 - Conventional commits: `feat: ...`, `fix: ...`.
+- Docs structured and terse: fewest words, one fact per line.
 
 **Shrink.** Ask it to shrink a repo or a module and it cuts as many source lines as it
 can without changing behaviour or dropping a feature. Each cut is diffed against the old
 code on random inputs and gets its own commit. Each module must pass the full tests and
 be no slower. Files, folders and imports off the language standard are migrated to it in
-their own commit. Bugs it finds are left in place and listed in the report.
+their own commit, and so are docs off this style. Bugs it finds are left in place and listed in the report.
 
 It loads by itself whenever the agent writes, changes, reviews or commits code. Use
 `/lean` to call it by name.

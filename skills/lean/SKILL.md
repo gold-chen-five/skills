@@ -1,6 +1,6 @@
 ---
 name: lean
-description: The user's coding habits. No comments, fastest, fewest lines, correct at edges, verified, language-standard layout, conventional commits. Use whenever writing, changing, reviewing or committing code, or when asked to shrink a codebase.
+description: The user's coding habits. No comments, fastest, fewest lines, correct at edges, verified, language-standard layout, conventional commits, terse structured docs. Use whenever writing, changing, reviewing or committing code or docs, or when asked to shrink a codebase.
 ---
 
 # lean
@@ -57,6 +57,12 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Report what's true, incl. unverified.
 - Attribute a claim to a person only with a source.
 
+## Docs
+- Every file, skill, README, doc: this file's style.
+- Structure: headings, lists, tables; no prose walls.
+- Fewest words: 2 beats 3, 3 beats 5.
+- One fact per line.
+
 ## Commit
 - One change per commit.
 - Subject: `type: what changed`; lowercase, imperative, no period.
@@ -75,6 +81,7 @@ Only when asked to shrink a repo or module.
 - Target: as small as possible, not golfed. Half is a checkpoint, not a goal.
 - Hunt: dead code, duplicates, reinvented stdlib, needless deps, unused config.
 - Layout off standard: migrate, own commit.
+- Docs off style: rewrite, own commit.
 - List candidates, lines saved each, biggest first.
 - Large repo: one worktree per module, parallel agents.
 - Each cut: affected tests, diff touched code.
