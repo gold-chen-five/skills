@@ -1,6 +1,6 @@
 ---
 name: jo
-description: The user's coding habits. No comments, fastest, fewest lines, correct at edges, verified, language-standard layout, conventional commits, terse structured docs. Use whenever writing, changing, reviewing or committing code or docs, or when asked to shrink a codebase.
+description: The user's coding habits. Use whenever writing, changing, reviewing or committing code or docs, or shrinking a codebase.
 ---
 
 # jo
@@ -36,7 +36,7 @@ Checks per [verify](../verify/SKILL.md).
 - No unused options.
 - No impossible-state checks.
 - Algorithm and data layout first.
-- Edges right first time: empty, one, max, overflow, unicode, concurrency, errors.
+- Edges right first time, and tested: empty, one, max, overflow, unicode, concurrency, errors.
 
 ## System
 - Few files, layers, deps.
@@ -61,7 +61,6 @@ Checks per [verify](../verify/SKILL.md).
 ## Proof
 - No tests: write them; first read [verify](../verify/SKILL.md); never example unit tests.
 - Perf claim: bench before/after.
-- Fix wrong tests; never to pass.
 - Verify, don't claim.
 - Report what's true, incl. unverified.
 - Attribute a claim to a person only with a source.
@@ -82,24 +81,7 @@ Checks per [verify](../verify/SKILL.md).
 - No Co-Authored-By or "Generated with" lines, in commits or PRs.
 
 ## Shrink
-Only when asked to shrink a repo or module.
-- Same behaviour, every feature kept.
-- Count source code only: not comments, blanks, tests.
-- Baseline: lines (tokei/cloc), tests, bench.
-- Pin behaviour: diff old vs new on many random inputs.
-- Target: as small as possible, not golfed. Half is a checkpoint, not a goal.
-- Hunt: dead code, duplicates, reinvented stdlib, needless deps, unused config.
-- Layout off standard: migrate, own commit.
-- Docs off style: rewrite, own commit.
-- List candidates, lines saved each, biggest first.
-- Large repo: one worktree per module, parallel agents.
-- Each cut: affected tests, diff touched code.
-- Each module: full tests, bench; slower: revert.
-- Module fails: bisect, revert the cut.
-- Bug found: keep behaviour until shrunk; then fix, own commit.
-- Keep cutting until no cut passes.
-- Stuck: redesign the module, then cut again.
-- Report: lines before/after per module, bugs fixed.
+Only when asked to shrink a repo or module: follow [shrink.md](shrink.md).
 
 ## Ownership
 - Task first.

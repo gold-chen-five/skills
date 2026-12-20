@@ -1,6 +1,6 @@
 ---
 name: verify
-description: Verification habits. Integration, end-to-end, property tests on real data; no example unit tests; targeted formal checks (TLA+, Lean, code verifiers). Use when testing, verifying or proving code, or to prune tests or resync proofs.
+description: The user's testing and verification habits. Use when writing or running tests, verifying or proving code, pruning tests or resyncing proofs.
 ---
 
 # verify
@@ -9,7 +9,6 @@ description: Verification habits. Integration, end-to-end, property tests on rea
 - Good tests first, then fewest; never cut one that catches a unique bug.
 - Test as users run it; assert behaviour, not implementation.
 - A check never seen failing proves nothing.
-- Tests cost tokens every run: no filler.
 
 ## Tests
 - No example unit tests; use integration, end-to-end, property, differential.
@@ -19,11 +18,9 @@ description: Verification habits. Integration, end-to-end, property tests on rea
 - One behaviour per test; failure message names the bug.
 - Expected value: from the requirement, never the code under test.
 - Errors: assert the type, not the message.
-- Edges: empty, one, max, overflow, unicode, concurrency, errors.
 - Deterministic: seeded random, no sleeps.
 - One property test over many examples; one end-to-end path over many mocked units.
 - New behaviour: extend a test first; overlaps: merge.
-- Proved or verified: no example tests.
 - Inner loop: affected tests; full suite before commit; output failures only.
 - Low-value tests in touched code: delete or rewrite; whole suite: suggest prune.
 
@@ -58,14 +55,12 @@ description: Verification habits. Integration, end-to-end, property tests on rea
 - Found: fix it; failing test first (property seed or integration), then the fix.
 - Write the fix per [jo](../jo/SKILL.md).
 - Not from this change: fix as own commit, after the task.
-- Needs a design trade-off or breaks external callers: recommend, ask; keep working.
 
 ## Report
 - Sized to the change: small change, one line.
 - Tests run, results, data source; added, deleted, why; mocks, why.
 - Properties, tool, bounds, states; checks seen failing; counterexamples: bug or spec error.
 - Bugs: fixed, or asked and why.
-- Unproved, unverified: listed, why.
 
 ## Modes
 - `/verify prune`, "prune the tests": follow [prune.md](prune.md).
