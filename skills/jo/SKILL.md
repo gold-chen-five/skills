@@ -50,7 +50,7 @@ description: The user's coding habits. No comments, fastest, fewest lines, corre
 - Project differs: match project, say so.
 
 ## Proof
-- No tests: write them.
+- No tests: write them, per verify.
 - Perf claim: bench before/after.
 - Fix wrong tests; never to pass.
 - Verify, don't claim.
