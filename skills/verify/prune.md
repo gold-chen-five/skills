@@ -10,6 +10,7 @@ Rewrite a test suite to SKILL.md; nothing checked is lost.
 ## Pin
 - New suite kills every mutant the old one did.
 - Coverage not lower.
+- Clearly slower: rework; still slower: list.
 
 ## Each test
 - Keep: meets SKILL.md.

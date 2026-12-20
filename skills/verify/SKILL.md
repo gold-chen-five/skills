@@ -27,6 +27,8 @@ description: The user's testing and verification habits. Use when writing or run
 
 ## Data
 - Real first: production samples, files, services (local, container, sandbox, test account).
+- Real data recorded once as fixtures; re-record on purpose.
+- Never write to production.
 - Secrets, PII: anonymize, keep shape.
 - Mock only if real is impossible: paid, destructive, unreachable, unrepeatable.
 - Mocks: at the system edge, captured from real; reason in report.
@@ -38,6 +40,7 @@ description: The user's testing and verification habits. Use when writing or run
 - New check: decide; report target, tool, cost. Existing: rerun freely.
 - Concurrency, ordering: TLA+ (TLC, Apalache).
 - Holds at every size: Lean 4, plus differential test against the code.
+- Differential: Lean model built as a CLI; both sides take the same random inputs as JSON.
 - Code-level verifier exists (Kani, Verus, CBMC, Dafny): prefer it over Lean.
 - None fits: property tests on real code, never a hand model.
 - Spec maps to code: same names, same atomic steps, constants from real config.
@@ -47,7 +50,7 @@ description: The user's testing and verification habits. Use when writing or run
 - TLA+ counterexample: replay on real code; no repro: model wrong until shown.
 - Never weaken a property or test to pass.
 - Lean axioms: only `propext`, `Classical.choice`, `Quot.sound`; never `sorry`, `native_decide`, `Lean.ofReduceBool`.
-- Pinned toolchain; one fast command reruns it.
+- Pinned toolchain, installed if missing; one fast command reruns it.
 - Property, harm: one plain sentence each; counterexample: steps in the code's words.
 - Beside the spec: covered files, functions, sync commit; move it only after confirming.
 - Stuck: three failed approaches on one goal: stop, report the gap.

@@ -5,7 +5,8 @@ The user's verification habits, one rule per line.
 ## Rules
 - No example unit tests.
 - Tests: integration, end-to-end, property.
-- Real data; mock only when real is impossible.
+- Real data, recorded as fixtures; mock only when real is impossible.
+- Never write to production.
 - Good tests first, then fewest.
 - Each test catches a distinct bug.
 - Formal checks: where bugs cost most, tests reach least.
