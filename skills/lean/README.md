@@ -1,22 +1,25 @@
 # lean
 
-The user's coding habits, one line per rule.
+The user's coding habits, one rule per line.
 
-- No comments, except to warn of a trap.
-- Correct first, then fastest, then fewest lines.
-- Once code works, rewrite it in half the lines, and again, until a cut fails or makes it
-  slower.
-- Edge cases right the first time, verified by running the tests, and an honest report.
-- Language-standard layout and imports; a package is a library, not a folder for sorting
-  code.
+## Rules
+- No comments, except traps.
+- Correct, then fast, then short.
+- Works: halve it; repeat until a cut fails or slows.
+- Edges right first time; tests run; honest report.
+- Standard layout; package = library, not folder.
 - Conventional commits: `feat: ...`, `fix: ...`.
-- Docs structured and terse: fewest words, one fact per line.
+- Docs: structured, fewest words.
 
-**Shrink.** Ask it to shrink a repo or a module and it cuts as many source lines as it
-can without changing behaviour or dropping a feature. Each cut is diffed against the old
-code on random inputs and gets its own commit. Each module must pass the full tests and
-be no slower. Files, folders and imports off the language standard are migrated to it in
-their own commit, and so are docs off this style. Bugs it finds are left in place and listed in the report.
+## Shrink
+On request: cut a repo or module to fewest source lines.
+- Same behaviour, every feature kept.
+- Each cut: diffed on random inputs, own commit.
+- Each module: full tests pass, no slower.
+- Off-standard layout: migrated, own commit.
+- Off-style docs: rewritten, own commit.
+- Bugs found: kept, listed.
 
-It loads by itself whenever the agent writes, changes, reviews or commits code. Use
-`/lean` to call it by name.
+## Use
+- Loads itself when writing, changing, reviewing, committing code or docs.
+- `/lean`: call by name.

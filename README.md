@@ -1,11 +1,10 @@
 # skills
 
-Agent skills for **Claude Code**, **Codex** and **OpenCode**. Install only the ones you
-need.
+Agent skills for Claude Code, Codex, OpenCode.
 
-| Skill | What it does | Use |
+| Skill | Does | Call |
 |---|---|---|
-| [lean](skills/lean) | The user's coding habits, one line per rule: no comments, fastest, fewest lines, verified, conventional commits. Can also shrink an existing repo without changing behaviour. | `/lean` |
+| [lean](skills/lean) | Coding habits: no comments, fastest, fewest lines, verified, terse docs. Shrinks repos on request. | `/lean` |
 
 ## Install
 
@@ -15,22 +14,25 @@ bunx skills add gold-chen-five/skills --skill lean
 npx skills add gold-chen-five/skills --skill lean
 ```
 
-That's it. It asks which tools to install for; pick Claude Code, Codex and/or OpenCode.
+Pick tools: Claude Code, Codex, OpenCode.
 
-| Tool | Switch on with |
+| Tool | Call |
 |---|---|
 | Claude Code | `/lean` |
-| Codex | `$lean` (Codex has no custom slash commands) |
+| Codex | `$lean` (no custom slash commands) |
 | OpenCode | `/lean` |
 
-Update with `bunx skills update` (or `npx skills update`), remove with
-`bunx skills remove lean` (or `npx skills remove lean`).
+- Update: `bunx skills update`
+- Remove: `bunx skills remove lean`
+- `npx` works too.
 
-## Adding a skill
+## Add a skill
 
-Create `skills/<name>/SKILL.md` with `name: <name>` in the frontmatter. The folder name and
-`name` must match, in lowercase letters, digits and hyphens. Add a `README.md` next to it
-for humans, then add a row to the table above.
+- `skills/<name>/SKILL.md`, frontmatter `name: <name>`.
+- Name = folder; lowercase, digits, hyphens.
+- `README.md` beside it, for humans.
+- Add a table row.
+- Docs: lean style.
 
 ## License
 
