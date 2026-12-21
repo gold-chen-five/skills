@@ -5,7 +5,7 @@ Cut a repo or module to fewest concepts and source tokens, same behaviour.
 - Same behaviour, every feature kept.
 - Count source tokens only: not comments, asserts, tests.
 - Baseline: source tokens, tests, bench.
-- Tokens: `uv run --with pygments` [count_tokens.py](count_tokens.py) `<paths>`; any language; skips comments, docstrings, asserts, tests.
+- Tokens: `uv run --with pygments` [count_tokens.py](count_tokens.py) `<paths>`; any language; skips comments, docstrings, asserts, tests; where Pygments mislexes (e.g. Odin), counts with a generic C-like lexer and says so.
 - Exact counts needed: tree-sitter or the language's lexer.
 - Same counter before and after.
 - Pin behaviour: diff old vs new on many random inputs.
