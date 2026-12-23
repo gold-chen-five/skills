@@ -3,7 +3,7 @@
 The user's coding habits, one rule per line.
 
 ## Rules
-- Flow: design check, failing test, code, full suite, proof.
+- Flow: design check, code, tests, full suite, proof.
 - Comments: non-obvious why only.
 - Correct, then fast, then short; hot path fastest, elsewhere clearest.
 - Fewest concepts: special cases designed away; size in tokens, not lines.

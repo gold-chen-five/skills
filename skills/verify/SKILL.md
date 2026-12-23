@@ -21,7 +21,8 @@ description: The user's testing and verification habits. Use when writing or run
 - Errors: assert the type, not the message.
 - Deterministic: seeded random, no sleeps.
 - One property test over many examples; one end-to-end path over many mocked units.
-- New behaviour: extend a test first; overlaps: merge.
+- New behaviour: code first, then extend a test; overlaps: merge.
+- New test: break the code once; the test must fail.
 - Inner loop: affected tests; full suite before commit; output failures only.
 - Low-value tests in touched code: delete or rewrite; whole suite: suggest prune.
 
@@ -56,7 +57,7 @@ description: The user's testing and verification habits. Use when writing or run
 - Stuck: three failed approaches on one goal: stop, report the gap.
 
 ## Bugs
-- Found: fix it; failing test first (property seed or integration), then the fix.
+- Found: fix it, then test it (property seed or integration); without the fix, the test must fail.
 - Write the fix per [jo](../jo/SKILL.md).
 - Not from this change: fix as own commit, after the task.
 

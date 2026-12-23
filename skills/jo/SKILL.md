@@ -14,10 +14,10 @@ description: The user's coding habits. Use whenever writing, changing, reviewing
 ## Flow
 Checks per [verify](../verify/SKILL.md).
 1. Promise at risk: new design, TLA+ before code; existing code, model it from the code.
-2. Behaviour change: failing test first; Lean statement.
-3. Code; inner loop: property, affected tests.
+2. Code; inner loop: affected tests.
+3. Behaviour change: test after the code; break the code once, the test must fail.
 4. Full suite, end-to-end.
-5. Proof, code verifier; break once.
+5. Lean statement, proof, code verifier; break once.
 6. Report.
 
 ## Code
