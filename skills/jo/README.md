@@ -10,7 +10,7 @@ The user's coding habits: only what a strong model doesn't already do.
 - Docs: structured, fewest words.
 
 ## Shrink
-On request: cut a repo or module to fewest concepts and tokens, same behaviour. Size in tokens, via `count_tokens.py`.
+On request: cut dead code and duplicates from a repo or module, same behaviour. Stops when cuts get small; reports bugs found.
 
 ## Use
 - Loads itself when writing, changing, reviewing, committing code or docs.

@@ -1,24 +1,12 @@
 # shrink
 
-Cut a repo or module to fewest concepts and source tokens, same behaviour.
+Less code to understand: same behaviour, every feature kept, no slower.
 
-- Same behaviour, every feature kept.
-- Count source tokens only: not comments, asserts, tests.
-- Baseline: source tokens, tests, bench.
-- Tokens: `uv run --with pygments` [count_tokens.py](count_tokens.py) `<paths>`; any language; skips comments, docstrings, asserts, tests; where Pygments mislexes (e.g. Odin), counts with a generic C-like lexer and says so.
-- Exact counts needed: tree-sitter or the language's lexer.
-- Same counter before and after.
-- Pin behaviour: diff old vs new on many random inputs.
-- Target: as small as possible, not golfed. Half is a checkpoint, not a goal.
-- Hunt: dead code, duplicates, reinvented stdlib, needless deps, unused config.
-- Layout off standard: migrate, own commit.
-- Docs off style: rewrite, own commit.
-- List candidates, tokens saved each, biggest first.
-- Large repo: one worktree per module, parallel agents.
-- Each cut: affected tests, diff touched code.
-- Each module: full tests, bench; slower: revert.
-- Module fails: bisect, revert the cut.
-- Bug found: keep behaviour until shrunk; then fix, own commit.
-- Keep cutting until no cut passes.
-- Stuck: redesign the module, then cut again.
-- Report: tokens before/after per module, bugs fixed.
+- Start: note the commit; full tests pass. Thin tests: first add ones that pin today's behaviour.
+- Cut, biggest first: dead code, duplicates, unused options and config, reinvented standard library, needless dependencies.
+- Not golfed: no crammed lines, no shortened names.
+- Each cut: own commit, affected tests pass.
+- Each module: full tests, old and new output compared on many inputs, hot paths timed. Different or slower: revert.
+- Bug found: keep the behaviour and note it; after the shrink, fix it in its own commit with a test.
+- Stop when cuts get small: a few lines each.
+- Report: lines cut without tests (`git diff --shortstat <start> -- . ':!*test*'`), bugs found and fixed.
