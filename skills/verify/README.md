@@ -3,20 +3,21 @@
 The user's verification habits, one rule per line.
 
 ## Rules
-- No example unit tests.
-- Tests: integration, end-to-end, property.
+- Always rules: no exceptions; the rest are defaults, broken only with a reason.
+- Tests: property, integration, end-to-end, differential.
+- Example tests: only for edges, spec vectors, known failing inputs.
 - Real data, recorded as fixtures; mock only when real is impossible.
 - Never write to production.
 - Good tests first, then fewest.
 - Each test catches a distinct bug.
 - Formal checks: where bugs cost most, tests reach least.
-- TLA+: concurrency, ordering.
-- Lean: must hold at every size.
-- Code-level verifier exists: preferred over Lean.
+- Tool: strongest that fits, closest to the real code.
+- TLA+: concurrent design; schedule explorer: concurrent code.
+- Must hold at every size: verifier on the code, else Lean.
 - New formal check: AI decides, reports cost.
-- Stuck proof: stops after three approaches, reports the gap.
+- Stuck proof: stops when attempts rule nothing out, reports the gap.
 - Every check shown failing on broken code.
-- Counterexamples replayed on real code.
+- Counterexamples replayed on real code; bugs reproduced before the fix.
 - Lean: no `sorry`, `native_decide`, custom axioms.
 - Bugs: AI fixes, own commit; design trade-offs, broken callers: asks.
 - Honest report, sized to the change: unproved, mocked, listed.

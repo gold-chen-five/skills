@@ -13,11 +13,11 @@ description: The user's coding habits. Use whenever writing, changing, reviewing
 
 ## Flow
 Checks per [verify](../verify/SKILL.md).
-1. Promise at risk: new design, TLA+ before code; existing code, model it from the code.
-2. Code; inner loop: affected tests.
+1. Promise at risk: new design, model it before code; existing code, check the code itself; model only what that can't reach.
+2. Bug: reproduce it. Then code; inner loop: affected tests.
 3. Behaviour change: test after the code; break the code once, the test must fail.
 4. Full suite, end-to-end.
-5. Lean statement, proof, code verifier; break once.
+5. Promise at risk: proof or code verifier; break once.
 6. Report.
 
 ## Code
@@ -29,11 +29,11 @@ Checks per [verify](../verify/SKILL.md).
 - Size in tokens, not lines; cramming saves nothing.
 - Asserts, comments, tests: not counted.
 - Shorter, not slower, not denser.
-- Best complexity everywhere.
+- Input can grow: best complexity.
 - Hot path: fastest; cache-friendly layout, no needless allocs or copies.
 - Elsewhere: clearest.
 - No pass-through wrappers.
-- No one-caller abstractions.
+- One-caller abstraction: only if the caller gets clearer.
 - No unused options.
 - Impossible states: unrepresentable by types first; else assert; never handle.
 - Algorithm and data layout first.
@@ -60,17 +60,18 @@ Checks per [verify](../verify/SKILL.md).
 - Project differs: match project, say so.
 
 ## Proof
-- No tests: write them; first read [verify](../verify/SKILL.md); never example unit tests.
+- No tests: write them; first read [verify](../verify/SKILL.md).
 - Perf claim: bench before/after.
 - Verify, don't claim.
 - Report what's true, incl. unverified.
 - Attribute a claim to a person only with a source.
 
 ## Docs
-- Every file, skill, README, doc: this file's style.
+- Skills, READMEs, references: this file's style.
+- Design docs, explanations: short prose; keep the reasoning.
 - Structure: headings, lists, tables; no prose walls.
-- Fewest words: 2 beats 3, 3 beats 5.
-- One fact per line.
+- Fewest words that keep the meaning.
+- Lists: one fact per line.
 
 ## Commit
 - One change per commit.

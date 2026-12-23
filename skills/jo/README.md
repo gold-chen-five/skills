@@ -11,7 +11,7 @@ The user's coding habits, one rule per line.
 - Edges right first time; tests run; honest report.
 - Standard layout; package = library, not folder.
 - Conventional commits: `feat: ...`, `fix: ...`.
-- Docs: structured, fewest words.
+- Docs: structured, fewest words; design docs keep the reasoning.
 
 ## Shrink
 On request: cut a repo or module to fewest concepts and tokens.
