@@ -4,7 +4,7 @@ Agent skills for Claude Code, Codex, OpenCode.
 
 | Skill | Does | Call |
 |---|---|---|
-| [jo](skills/jo) | Coding habits: fewest concepts, hot path fastest, verified, terse docs. Shrinks repos on request. | `/jo` |
+| [jo](skills/jo) | Coding habits: simple code, tests that catch the bug, clean commits, terse docs. Shrinks repos on request. | `/jo` |
 | [verify](skills/verify) | Verification: integration and e2e tests on real data, targeted formal checks (TLA+, Lean). Prunes tests, resyncs checks on request. | `/verify` |
 
 ## Install
